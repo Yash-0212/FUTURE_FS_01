@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional Full Stack Web Developer Portfolio - Showcase of skills, interactive resume, and web development projects for Future Interns FS-01.">
+    <title>Alex Rivera | Full Stack Web Developer Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dark-theme">
+
+    <!-- Header & Navigation -->
+    <header class="navbar-header" id="navbar">
+        <div class="container nav-container">
+            <a href="#hero" class="brand-logo">
+                <span class="logo-accent">&lt;/&gt;</span> Alex<span class="logo-light">Rivera</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle dark/light theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <a href="#contact" class="btn btn-primary btn-sm">Hire Me</a>
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-background-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+            </div>
+            
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="badge-pill">
+                        <span class="pulse-dot"></span> Available for New Projects & Roles
+                    </div>
+                    <h1 class="hero-title">
+                        Building <span class="text-gradient">Scalable Web Applications</span> & Digital Experiences
+                    </h1>
+                    <p class="hero-subtitle">
+                        Hi, I'm <strong>Alex Rivera</strong> — a passionate Full Stack Web Developer specializing in crafting responsive, high-performance web applications with modern frontend architectures and robust backend APIs.
+                    </p>
+
+                    <div class="hero-cta-group">
+                        <a href="#projects" class="btn btn-primary btn-lg">
+                            <i class="fa-solid fa-rocket"></i> View Projects
+                        </a>
+                        <a href="#contact" class="btn btn-outline btn-lg">
+                            <i class="fa-solid fa-envelope"></i> Get In Touch
+                        </a>
+                    </div>
+
+                    <div class="hero-stats">
+                        <div class="stat-card">
+                            <span class="stat-number" data-count="15">15+</span>
+                            <span class="stat-label">Projects Completed</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-number">100%</span>
+                            <span class="stat-label">Code Quality</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-number">FS-01</span>
+                            <span class="stat-label">Future Interns Track</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-card-wrapper">
+                    <div class="glass-card developer-card">
+                        <div class="dev-avatar">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+                        <div class="dev-info">
+                            <h3>Alex Rivera</h3>
+                            <p class="dev-role">Full Stack Developer</p>
+                        </div>
+                        <div class="dev-tags">
+                            <span>HTML5/CSS3</span>
+                            <span>JavaScript ES6+</span>
+                            <span>React.js</span>
+                            <span>Node.js</span>
+                            <span>REST APIs</span>
+                            <span>MongoDB</span>
+                        </div>
+                        <div class="dev-socials">
+                            <a href="https://github.com" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                            <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                            <a href="mailto:alex.rivera@example.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Biography</span>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="title-line"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-text-content">
+                        <h3>Crafting Clean Code & Purposeful Digital Products</h3>
+                        <p>
+                            I am a motivated Full Stack Web Developer with a strong foundation in modern web technologies. I love solving complex technical challenges, writing maintainable code, and designing interfaces that delight users.
+                        </p>
+                        <p>
+                            My development methodology focuses on component-based architecture, semantic web markup, dynamic state management, and accessible UI designs.
+                        </p>
+
+                        <div class="about-highlights">
+                            <div class="highlight-item">
+                                <i class="fa-solid fa-check-circle"></i>
+                                <div>
+                                    <h4>Clean & Modular Architecture</h4>
+                                    <p>Structured, readable code written for easy maintainability.</p>
+                                </div>
+                            </div>
+                            <div class="highlight-item">
+                                <i class="fa-solid fa-check-circle"></i>
+                                <div>
+                                    <h4>Responsive & Accessible UI</h4>
+                                    <p>Flawless user experience across mobile, tablet, and desktop devices.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-cards-grid">
+                        <div class="glass-card info-box">
+                            <i class="fa-solid fa-graduation-cap box-icon"></i>
+                            <h4>Education</h4>
+                            <p class="box-main">B.S. in Computer Science</p>
+                            <p class="box-sub">Focus on Web & Software Systems</p>
+                        </div>
+                        <div class="glass-card info-box">
+                            <i class="fa-solid fa-briefcase box-icon"></i>
+                            <h4>Internship</h4>
+                            <p class="box-main">Future Interns</p>
+                            <p class="box-sub">Full Stack Web Development Track (FS)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section section-padding bg-alt">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">My Stack</span>
+                    <h2 class="section-title">Technical Expertise</h2>
+                    <div class="title-line"></div>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Frontend Skill Category -->
+                    <div class="glass-card skill-category-card">
+                        <div class="category-header">
+                            <i class="fa-solid fa-laptop-code category-icon"></i>
+                            <h3>Frontend Development</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>HTML5 & CSS3 / Modern Flexbox & Grid</span>
+                                    <span>95%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress" style="width: 95%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>JavaScript (ES6+, Async, DOM)</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress" style="width: 90%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>React.js & Component Architecture</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress" style="width: 85%;"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Backend Skill Category -->
+                    <div class="glass-card skill-category-card">
+                        <div class="category-header">
+                            <i class="fa-solid fa-server category-icon"></i>
+                            <h3>Backend & Databases</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Node.js & Express APIs</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress" style="width: 85%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>MongoDB / Database Schemas</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress" style="width: 80%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>RESTful Web Services & JSON APIs</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress" style="width: 90%;"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tools Skill Category -->
+                    <div class="glass-card skill-category-card">
+                        <div class="category-header">
+                            <i class="fa-solid fa-screwdriver-wrench category-icon"></i>
+                            <h3>Tools & Workflow</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Git & GitHub Version Control</span>
+                                    <span>92%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress" style="width: 92%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>UI/UX Design & Responsive Layouts</span>
+                                    <span>88%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress" style="width: 88%;"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Performance Optimization & SEO</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress" style="width: 85%;"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Portfolio Showcase</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                    <div class="title-line"></div>
+                </div>
+
+                <!-- Filter Controls -->
+                <div class="filter-controls">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+                    <button class="filter-btn" data-filter="frontend">Frontend</button>
+                </div>
+
+                <!-- Project Grid -->
+                <div class="projects-grid">
+                    <!-- Project Item 1 -->
+                    <div class="project-card glass-card" data-category="fullstack">
+                        <div class="project-banner">
+                            <div class="project-tag">Task 2 - Future Interns</div>
+                            <i class="fa-solid fa-address-book project-icon-placeholder"></i>
+                        </div>
+                        <div class="project-body">
+                            <h3>Client Lead Management CRM</h3>
+                            <p>A full-featured Mini CRM for capturing, categorizing, updating lead statuses, and tracking sales follow-ups.</p>
+                            <div class="project-tech-stack">
+                                <span>HTML5/CSS3</span>
+                                <span>JavaScript ES6</span>
+                                <span>localStorage</span>
+                                <span>CRM Logic</span>
+                            </div>
+                            <div class="project-links">
+                                <button class="btn btn-sm btn-outline open-modal-btn" data-project="crm">
+                                    <i class="fa-solid fa-circle-info"></i> Details
+                                </button>
+                                <a href="../FUTURE_FS_02/index.html" class="btn btn-sm btn-primary" target="_blank">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project Item 2 -->
+                    <div class="project-card glass-card" data-category="frontend">
+                        <div class="project-banner alt-banner">
+                            <div class="project-tag">Task 3 - Future Interns</div>
+                            <i class="fa-solid fa-store project-icon-placeholder"></i>
+                        </div>
+                        <div class="project-body">
+                            <h3>Velour Artisan Café & Pitch Deck</h3>
+                            <p>Premium local restaurant web application complete with interactive menu, online reservation, and business growth pitch deck.</p>
+                            <div class="project-tech-stack">
+                                <span>Vanilla JS</span>
+                                <span>CSS Grid</span>
+                                <span>Interactive UI</span>
+                                <span>Pitch Deck</span>
+                            </div>
+                            <div class="project-links">
+                                <button class="btn btn-sm btn-outline open-modal-btn" data-project="cafe">
+                                    <i class="fa-solid fa-circle-info"></i> Details
+                                </button>
+                                <a href="../FUTURE_FS_03/index.html" class="btn btn-sm btn-primary" target="_blank">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project Item 3 -->
+                    <div class="project-card glass-card" data-category="fullstack">
+                        <div class="project-banner third-banner">
+                            <div class="project-tag">Task 1 - Future Interns</div>
+                            <i class="fa-solid fa-user-gear project-icon-placeholder"></i>
+                        </div>
+                        <div class="project-body">
+                            <h3>Personal Portfolio Platform</h3>
+                            <p>An interactive, responsive portfolio website with theme toggling, project filtering, and interactive contact notifications.</p>
+                            <div class="project-tech-stack">
+                                <span>HTML5</span>
+                                <span>CSS Variables</span>
+                                <span>Modern JS</span>
+                                <span>SEO Friendly</span>
+                            </div>
+                            <div class="project-links">
+                                <button class="btn btn-sm btn-outline open-modal-btn" data-project="portfolio">
+                                    <i class="fa-solid fa-circle-info"></i> Details
+                                </button>
+                                <a href="#hero" class="btn btn-sm btn-primary">
+                                    <i class="fa-solid fa-check"></i> Current Site
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience & Timeline Section -->
+        <section id="experience" class="experience-section section-padding bg-alt">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Career Journey</span>
+                    <h2 class="section-title">Experience & Internship</h2>
+                    <div class="title-line"></div>
+                </div>
+
+                <div class="timeline">
+                    <div class="timeline-item left">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">July 2026 - Present</span>
+                            <h3>Full Stack Web Development Intern</h3>
+                            <span class="timeline-company">Future Interns (Track: FS)</span>
+                            <p>Developing full-stack web applications including a Personal Portfolio (Task 1), Client Lead Management Mini CRM (Task 2), and Local Business Web Pitch Application (Task 3).</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item right">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-card">
+                            <span class="timeline-date">2025 - 2026</span>
+                            <h3>Frontend Developer Freelancer</h3>
+                            <span class="timeline-company">Self-Employed</span>
+                            <p>Designed and deployed responsive web interfaces for clients, optimizing page load speeds, implementing client-side form validation, and enhancing accessibility compliance.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Get In Touch</span>
+                    <h2 class="section-title">Contact Me</h2>
+                    <div class="title-line"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info-cards">
+                        <div class="glass-card contact-card">
+                            <i class="fa-solid fa-envelope contact-icon"></i>
+                            <div>
+                                <h4>Email Me</h4>
+                                <p>alex.rivera@example.com</p>
+                            </div>
+                        </div>
+                        <div class="glass-card contact-card">
+                            <i class="fa-solid fa-location-dot contact-icon"></i>
+                            <div>
+                                <h4>Location</h4>
+                                <p>San Francisco, CA (Remote)</p>
+                            </div>
+                        </div>
+                        <div class="glass-card contact-card">
+                            <i class="fa-brands fa-github contact-icon"></i>
+                            <div>
+                                <h4>GitHub Repository</h4>
+                                <p>FUTURE_FS_01</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="glass-card contact-form-wrapper">
+                        <h3>Send a Message</h3>
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-group">
+                                <label for="user-name">Full Name *</label>
+                                <input type="text" id="user-name" required placeholder="John Doe">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="user-email">Email Address *</label>
+                                <input type="email" id="user-email" required placeholder="john@example.com">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="user-subject">Subject</label>
+                                <input type="text" id="user-subject" placeholder="Project Inquiry / Job Opportunity">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="user-message">Message *</label>
+                                <textarea id="user-message" rows="5" required placeholder="Hello Alex, I'd like to discuss a project..."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block">
+                                <i class="fa-solid fa-paper-plane"></i> Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p>&copy; 2026 Alex Rivera. Built for Future Interns Internship (Track Code: FS).</p>
+            <div class="footer-links">
+                <a href="#hero">Back to Top <i class="fa-solid fa-arrow-up"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast hidden">
+        <i class="fa-solid fa-circle-check toast-icon"></i>
+        <div class="toast-content">
+            <span class="toast-title">Message Sent!</span>
+            <span class="toast-desc">Thank you for reaching out. I'll get back to you shortly.</span>
+        </div>
+    </div>
+
+    <!-- Project Detail Modal -->
+    <div id="project-modal" class="modal-overlay hidden">
+        <div class="modal-content glass-card">
+            <button class="modal-close" id="modal-close"><i class="fa-solid fa-xmark"></i></button>
+            <div id="modal-body">
+                <!-- Injected via JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
